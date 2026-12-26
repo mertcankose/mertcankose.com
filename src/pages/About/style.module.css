@@ -3,39 +3,41 @@
     flex flex-col
     w-full md:w-3/4 
     mx-auto
-    px-10 md:px-0
+    px-5 md:px-0
     mt-10 md:mt-20 mb-20
 }
 
 .heading {
     @apply
     text-4xl md:text-6xl
-    font-bold text-left
+    font-bold text-left;
+    font: 500 clamp(2.4rem, 4.6vw, 4rem)/1.05 var(--display);
+    letter-spacing: -0.03em;
 }
 
 .description {
     @apply
-    text-gray-500
-    mt-2 md:mt-6 
+    text-[color:var(--soft)]
+    mt-5 md:mt-6 
     text-base md:text-lg xl:text-xl 
-    leading-6 md:leading-8 xl:leading-10 
+    leading-7 md:leading-8 xl:leading-10 
     text-left
 }
 
 .highlightText1 {
     @apply
-    text-purple-600
+    text-[color:var(--leaf)]
     font-semibold
 }
 
 .highlightText2 {
    @apply
-    text-pink-600
+    text-[color:var(--leaf)]
     font-semibold
 }
 
 .highlightText3 {
    @apply
-    text-yellow-600
+    text-[color:var(--leaf)]
     font-semibold
 }

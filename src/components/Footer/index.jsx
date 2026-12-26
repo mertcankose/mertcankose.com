@@ -1,38 +1,25 @@
-import { NavLink } from "react-router-dom";
-import styles from "./style.module.css";
+import { Link } from "react-router-dom";
 import { menu } from "../../constants/menu";
-import SocialBar from "../SocialBar";
-import { useEffect, useState } from "react";
+import { social } from "../../constants/social";
+import styles from "./style.module.css";
 
-const Footer = ({ className }) => {
-  const [isLoaded, setIsLoaded] = useState(false);
-
-  useEffect(() => {
-    setIsLoaded(true);
-  }, []);
-
-  if (!isLoaded) {
-    return null; // veya bir yükleme göstergesi
-  }
-
-  return (
-    <footer className={[styles.footer, className].join(" ")}>
-      <nav className={styles.nav}>
-        {menu.map((menu) => (
-          <NavLink
-            key={menu.name}
-            className={({ isActive }) =>
-              isActive ? styles.navItemActive : styles.navItem
-            }
-            to={menu.url}
-          >
-            {menu.name}
-          </NavLink>
+const Footer = () => (
+  <footer className={styles.footer}>
+    <div className={styles.inner}>
+      <nav className={styles.nav} aria-label="Footer">
+        {[...menu, { name: "Support", url: "/support" }].map((item) => (
+          <Link key={item.name} to={item.url}>{item.name}</Link>
         ))}
       </nav>
-      <SocialBar />
-    </footer>
-  );
-};
+      <div className={styles.social}>
+        {social.map((item) => (
+          <a key={item.name} href={item.url} target="_blank" rel="noopener noreferrer" aria-label={item.name}>
+            {item.icon}
+          </a>
+        ))}
+      </div>
+    </div>
+  </footer>
+);
 
 export default Footer;

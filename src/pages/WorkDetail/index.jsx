@@ -17,9 +17,8 @@ const WorkDetail = () => {
 
   useEffect(() => {
     const work = allWorks.find((work) => work.name === name);
-    console.log(work);
     setWork(work);
-  }, []);
+  }, [name]);
 
   const textPrettier = (text) => {
     const paragraphs = text.split("\n");
@@ -39,7 +38,7 @@ const WorkDetail = () => {
       </Helmet>
       <h2 className={styles.title}>{work?.title}</h2>
       <p className={styles.description}>{work?.description}</p>
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-3">
         {work?.appStore.length > 0 && (
           <ForwardBox icon={<Apple width="24" height="24" />} text="App Store" link={work?.appStore} />
         )}

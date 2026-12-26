@@ -1,0 +1,53 @@
+.character {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.arms {
+  transform-origin: 300px 480px;
+  animation: armsIn 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+
+/* Few, hard steps: reads as stop motion and barely repaints */
+.busyA,
+.busyB {
+  transform-origin: 300px 560px;
+  animation: busy 0.9s step-end infinite;
+}
+
+.busyB { animation-delay: -0.45s; }
+
+.eyes {
+  transform-origin: 300px 243px;
+  animation: blink 4.6s infinite;
+}
+
+.wave {
+  transform-origin: 470px 566px;
+  animation: wave 1.8s ease-in-out 3;
+}
+
+@keyframes busy {
+  0% { transform: none; }
+  33% { transform: translateY(-7px) rotate(-0.7deg); }
+  66% { transform: translateY(3px) rotate(0.6deg); }
+}
+
+@keyframes armsIn {
+  from { transform: translateY(46px) scale(0.94); opacity: 0; }
+}
+
+@keyframes blink {
+  0%, 95%, 100% { transform: scaleY(1); }
+  97.5% { transform: scaleY(0.08); }
+}
+
+@keyframes wave {
+  50% { transform: rotate(9deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .character * { animation: none !important; }
+}

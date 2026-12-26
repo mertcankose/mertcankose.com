@@ -1,6 +1,5 @@
 import { Helmet } from "react-helmet";
-import CareerLine from "../../components/CareerLine";
-import { allCareers } from "../../constants/career";
+import Badges from "../../components/Badges";
 
 const Career = () => {
   return (
@@ -12,7 +11,7 @@ const Career = () => {
           content="The career journey of Mertcan Köse — companies, roles, and projects across mobile and web."
         />
       </Helmet>
-      <CareerLine items={allCareers} className="mt-20" />
+      <Badges as="h1" />
     </>
   );
 };

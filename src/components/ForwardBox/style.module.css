@@ -1,7 +1,7 @@
 .link {
     @apply
     flex items-center gap-3
-    border rounded-lg
-    px-2 py-1
+    bg-white border rounded-xl whitespace-nowrap
+    px-3 py-2
     hover:border-gray-500 transition-all duration-150
 }

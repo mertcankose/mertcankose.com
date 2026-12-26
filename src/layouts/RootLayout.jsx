@@ -19,15 +19,24 @@ const Analytics = () => {
 };
 
 const RootLayout = () => {
+  const { pathname, hash } = useLocation();
+  const fullBleed = pathname === "/" || pathname === "/career";
+
+  useEffect(() => {
+    if (!hash) window.scrollTo({ top: 0, behavior: "instant" });
+  }, [pathname, hash]);
+
   return (
-    <main className="max-w-[1240px] mx-auto mb-8 flex flex-col">
+    <>
       <Analytics />
-      <Header className="h-16" />
-      <PhotoProvider>
-        <Outlet />
-      </PhotoProvider>
-      <Footer className="mt-16" />
-    </main>
+      <Header />
+      <main className={fullBleed ? undefined : "max-w-[1240px] min-h-[70vh] mx-auto"}>
+        <PhotoProvider>
+          <Outlet />
+        </PhotoProvider>
+      </main>
+      <Footer />
+    </>
   );
 };
 

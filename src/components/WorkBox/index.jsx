@@ -9,7 +9,6 @@ const WorkBox = ({ item, extra, className, imageClassName, ...props }) => {
   return (
     <Link
       to={item?.generalLink}
-      href={item.generalLink}
       aria-label={`Visit the ${item.title} project detail page`}
       title={`Visit the ${item.title} project detail page`}
       className={[styles.workBox, className, "relative"].join(" ")}
@@ -25,7 +24,7 @@ const WorkBox = ({ item, extra, className, imageClassName, ...props }) => {
         <div className="flex items-center justify-between">
           <div className="flex flex-wrap items-end gap-2 h-full">
             {item.tags.map((tag) => (
-              <Tag tag={tag} className="py-1.5 px-3" />
+              <Tag key={tag} tag={tag} className="py-1.5 px-3" />
             ))}
             {extra}
           </div>

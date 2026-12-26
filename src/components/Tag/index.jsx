@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import styles from "./style.module.css";
 
 const Tag = ({ tag, active, className }) => {
@@ -7,12 +8,12 @@ const Tag = ({ tag, active, className }) => {
     <div className={[styles.tag, className].join(" ")}>
       <div className={styles.tagContent}>
         {skills.map((skill, index) => (
-          <>
-            <span key={skill} className={styles.skill}>
+          <Fragment key={skill}>
+            <span className={styles.skill}>
               {skill}
             </span>
             {index < skills.length - 1 && <span className={styles.separator}>•</span>}
-          </>
+          </Fragment>
         ))}
       </div>
       {active && (

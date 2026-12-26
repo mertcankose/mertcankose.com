@@ -1,13 +1,15 @@
 .container {
   @apply flex flex-col gap-4
     mx-auto
-    px-10 md:px-0
+    px-5 md:px-8
     mt-10 md:mt-20 mb-20;
 }
 
 .heading {
   @apply text-4xl font-bold
     text-center;
+    font: 500 clamp(2.4rem, 4.6vw, 4rem)/1.05 var(--display);
+    letter-spacing: -0.03em;
 }
 
 .categories {
@@ -17,18 +19,15 @@
 }
 
 .categoryButton {
-  @apply px-6 py-3
-    rounded-full
-    text-base
-    border border-gray-200 dark:border-gray-700
-    hover:bg-gray-800 dark:hover:bg-gray-700
-    hover:text-white
-    hover:border-gray-800 dark:hover:border-gray-700
-    transition-all duration-200;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  transition: background 0.2s, color 0.2s;
 }
 
+.categoryButton:hover,
 .active {
-  @apply bg-gray-800 dark:bg-gray-700
-    border-gray-800 dark:border-gray-700
-    text-white;
+  color: #fff;
+  background: var(--ink);
 }

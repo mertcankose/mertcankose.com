@@ -10,11 +10,16 @@ const OnlyLink = ({ href, children, ...props }) => {
 };
 
 const LinkButton = ({ href, children, ...props }) => {
-  return (
-    <Link to={href}>
+  if (/^(https?:|mailto:)/.test(href)) {
+    return (
       <a href={href} {...props}>
         {children}
       </a>
+    );
+  }
+  return (
+    <Link to={href} {...props}>
+      {children}
     </Link>
   );
 };

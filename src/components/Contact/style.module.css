@@ -1,0 +1,82 @@
+.section {
+  background: var(--lamp);
+  scroll-margin-top: 4rem;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 3rem;
+  align-items: end;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 5rem 2rem 0;
+}
+
+.figure {
+  width: min(100%, 440px);
+  overflow: hidden;
+}
+
+.text {
+  align-self: center;
+  padding-bottom: 5rem;
+}
+
+.heading {
+  font: 500 clamp(2.6rem, 5.4vw, 4.6rem)/1.03 var(--display);
+  letter-spacing: -0.03em;
+}
+
+.lead {
+  max-width: 32rem;
+  margin-top: 1.25rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.actions > * {
+  padding: 0.8rem 1.4rem;
+  font-weight: 600;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.actions > *:hover,
+.actions .primary {
+  color: #fff;
+  background: var(--ink);
+}
+
+.actions .primary:hover {
+  background: var(--leaf);
+}
+
+.stackTitle {
+  margin-top: 2.5rem;
+  font: 600 1.6rem/1.2 var(--hand);
+}
+
+.stack {
+  max-width: 36rem;
+  margin-top: 0.4rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 820px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 4rem 1.25rem 0;
+  }
+  .text { order: -1; padding-bottom: 2rem; }
+  .figure { width: min(100%, 320px); justify-self: center; }
+}

@@ -1,24 +1,41 @@
 .footer {
-  @apply flex flex-col
-    items-center
-    gap-2 h-[120px];
-}
-.footer {
-  content-visibility: auto;
-  contain-intrinsic-size: 0 120px;
+  color: #fff;
+  background: var(--ink);
 }
 
-.nav {
-  @apply flex gap-3
-    mb-3;
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 2rem;
 }
 
-.navItem {
-  @apply text-gray-600
-    text-xl;
+.nav,
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
 }
 
-.navItemActive {
-  @apply text-gray-900
-    text-xl font-semibold;
+.nav a { padding: 0.5rem 0; }
+
+.nav a:hover { color: var(--lamp); }
+
+.social { gap: 0.75rem; }
+.social a { padding: 0.5rem; }
+/* The icons mix fills and strokes, so recolour them as a whole */
+.social svg { filter: brightness(0) invert(1); }
+.social a:hover svg { opacity: 0.6; }
+
+@media (max-width: 720px) {
+  .inner { padding: 2rem 1.25rem; }
+  .nav { gap: 0.25rem 1.5rem; }
+  .social {
+    gap: 0.5rem;
+    margin-left: -0.5rem;
+  }
 }

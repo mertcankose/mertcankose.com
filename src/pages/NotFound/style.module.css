@@ -1,4 +1,17 @@
 .notFound {
-    @apply
-    flex justify-center items-center mt-10
+  padding: 5rem 1.25rem;
+  text-align: center;
+}
+
+.notFound h1 {
+  font: 500 clamp(2.4rem, 4.6vw, 4rem)/1.05 var(--display);
+  letter-spacing: -0.03em;
+}
+
+.notFound a {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.4rem 0;
+  font-weight: 600;
+  border-bottom: 3px solid var(--lamp);
 }
