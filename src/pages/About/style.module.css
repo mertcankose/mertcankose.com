@@ -1,43 +1,43 @@
-.about {
-    @apply
-    flex flex-col
-    w-full md:w-3/4 
-    mx-auto
-    px-5 md:px-0
-    mt-10 md:mt-20 mb-20
+.section {
+  color: #fff;
+  background: var(--leaf);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 3rem;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 7rem 2rem;
 }
 
 .heading {
-    @apply
-    text-4xl md:text-6xl
-    font-bold text-left;
-    font: 500 clamp(2.4rem, 4.6vw, 4rem)/1.05 var(--display);
-    letter-spacing: -0.03em;
+  font: 500 clamp(2.4rem, 4.6vw, 4rem)/1.05 var(--display);
+  letter-spacing: -0.03em;
 }
 
-.description {
-    @apply
-    text-[color:var(--soft)]
-    mt-5 md:mt-6 
-    text-base md:text-lg xl:text-xl 
-    leading-7 md:leading-8 xl:leading-10 
-    text-left
+.list {
+  display: grid;
+  gap: 3rem;
 }
 
-.highlightText1 {
-    @apply
-    text-[color:var(--leaf)]
-    font-semibold
+.list h3 {
+  font: 500 clamp(1.8rem, 2.8vw, 2.4rem)/1.1 var(--display);
+  color: var(--lamp);
 }
 
-.highlightText2 {
-   @apply
-    text-[color:var(--leaf)]
-    font-semibold
+.list p {
+  max-width: 34rem;
+  margin-top: 0.6rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
 }
 
-.highlightText3 {
-   @apply
-    text-[color:var(--leaf)]
-    font-semibold
+@media (max-width: 820px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    padding: 5rem 1.25rem;
+  }
 }

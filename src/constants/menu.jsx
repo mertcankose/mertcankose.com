@@ -1,6 +1,6 @@
 export const menu = [
-  { name: "Apps", url: "/#apps" },
-  { name: "Career", url: "/career" },
-  { name: "Work", url: "/work" },
-  { name: "About", url: "/about" },
+  { name: "Apps", tr: "Uygulamalar", url: "/#apps" },
+  { name: "Career", tr: "Kariyer", url: "/career" },
+  { name: "Work", tr: "İşler", url: "/work" },
+  { name: "About", tr: "Hakkımda", url: "/about" },
 ];

@@ -1,0 +1,15 @@
+.reveal { opacity: 0; }
+
+/* An animation, not a transition, so it never fights the hover styles of what it wraps */
+.in {
+  opacity: 1;
+  animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(32px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; animation: none; }
+}

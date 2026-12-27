@@ -1,24 +1,68 @@
-.container {
-    @apply
-    flex flex-col gap-4
-    mx-auto
-    px-5 md:px-0
-    mt-10 md:mt-20 mb-20
-    lg:w-1/2 md:w-2/3 w-full
+.button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 1.4rem;
+  font-weight: 600;
+  color: #fff;
+  border-radius: 999px;
+  background: var(--ink);
+  transition: background 0.2s;
+}
+
+.button:hover { background: var(--leaf); }
+
+.email {
+  margin-top: 1rem;
+  color: var(--soft);
+}
+
+.section { background: var(--lamp); }
+
+.inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
 }
 
 .heading {
-    @apply
-    text-4xl font-bold
-    text-center
-    mb-8;
-    font: 500 clamp(2.4rem, 4.6vw, 4rem)/1.05 var(--display);
-    letter-spacing: -0.03em;
+  font: 500 clamp(2.4rem, 4.6vw, 4rem)/1.05 var(--display);
+  letter-spacing: -0.03em;
 }
 
-.description {
-    @apply
-    text-base
-    text-center
-    max-w-2xl mx-auto
+.lead {
+  margin-top: 1rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.apps {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.apps a {
+  display: block;
+  font: 600 1.3rem/1.2 var(--display);
+}
+
+.apps img {
+  width: 100%;
+  aspect-ratio: 1;
+  margin-bottom: 0.8rem;
+  object-fit: cover;
+  border-radius: 24%;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.apps a:hover img { transform: translateY(-6px) rotate(-3deg); }
+
+@media (max-width: 820px) {
+  .inner { padding: 4rem 1.25rem; }
+  .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apps img { transition: none; }
 }

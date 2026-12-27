@@ -9,6 +9,31 @@
   padding: 1rem 2rem 0;
 }
 
+/* Inner pages: a little shorter, so what follows peeks in */
+.page { min-height: min(700px, calc(100svh - 7rem)); }
+/* The other drawings are cut at the waist, so they stand on the bottom edge */
+.page .figure {
+  align-self: end;
+  width: min(100%, 520px);
+  padding: 1rem 0 0;
+}
+
+/* A landscape screenshot takes most of the row and runs towards the edge of the window */
+.wide { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+.wide .figure {
+  align-self: center;
+  width: auto;
+  justify-self: stretch;
+  margin-right: max(-9rem, (1240px - 100vw) / 2 - 1rem);
+  overflow: visible;
+}
+
+/* The page arrives in order: hello, title, the rest, then the drawing */
+.text > * { animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+.text > :nth-child(2) { animation-delay: 0.07s; }
+.text > :nth-child(3) { animation-delay: 0.14s; }
+.text > :nth-child(n + 4) { animation-delay: 0.21s; }
+
 .text {
   align-self: center;
   padding-bottom: 3rem;
@@ -17,7 +42,7 @@
 .hello {
   font: 600 2rem/1 var(--hand);
   color: var(--leaf);
-  transform: rotate(-3deg);
+  rotate: -3deg;
   transform-origin: left;
 }
 
@@ -125,9 +150,14 @@
 
 .figure {
   width: min(100%, 640px);
+  align-self: center;
   justify-self: center;
   overflow: hidden;
-  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+
+@keyframes rise {
+  from { transform: translateY(24px); opacity: 0; }
 }
 
 @keyframes pop {
@@ -143,8 +173,12 @@
   }
   .text { padding-bottom: 1rem; }
   .figure { width: min(100%, 460px); }
+  .page { min-height: 0; }
+  .wide { grid-template-columns: minmax(0, 1fr); }
+  .wide .figure { width: auto; margin-right: 0; }
+  .page .figure { width: min(100%, 380px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .built { animation: none; }
+  .built, .text > * { animation: none; }
 }

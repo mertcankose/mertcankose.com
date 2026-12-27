@@ -31,21 +31,97 @@
   padding: 0 max(2rem, calc((100vw - 1240px) / 2 + 2rem)) 2rem;
   overflow-x: auto;
   border-top: 6px solid #46554c;
-  scrollbar-color: #5d6f64 transparent;
+  scrollbar-width: none;
 }
 
-.hanger {
+.rail::-webkit-scrollbar { display: none; }
+
+.controls {
   display: flex;
-  flex: 0 0 272px;
+  align-items: center;
+  gap: 1rem;
+  max-width: 1240px;
+  margin: 0.5rem auto 0;
+  padding: 0 2rem;
+}
+
+.controls button {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  color: var(--ink);
+  border-radius: 50%;
+  background: var(--lamp);
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.controls button:hover:not(:disabled) { background: #fff; }
+.controls button:disabled { opacity: 0.3; }
+.controls :focus-visible { outline-color: var(--lamp); }
+
+/* Tall enough to grab with a thumb; the visible track is thin */
+.controls input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  cursor: grab;
+  appearance: none;
+  background: linear-gradient(#46554c, #46554c) center / 100% 6px no-repeat;
+}
+
+.controls input:active { cursor: grabbing; }
+
+.controls input::-webkit-slider-thumb {
+  width: 84px;
+  height: 22px;
+  appearance: none;
+  border: 0;
+  border-radius: 99px;
+  background: #fff;
+}
+
+.controls input::-moz-range-thumb {
+  width: 84px;
+  height: 22px;
+  border: 0;
+  border-radius: 99px;
+  background: #fff;
+}
+
+/* No gaps between the hangers, so their top borders join into one rail per row */
+.wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  row-gap: 3.5rem;
+  max-width: 1240px;
+  margin: 3rem auto 0;
+  padding: 0 1.25rem 2rem;
+}
+
+.wall .hanger {
+  padding: 0 0.75rem;
+  border-top: 6px solid #46554c;
+}
+
+.rail .hanger { flex: 0 0 272px; }
+
+.hanger { display: flex; }
+
+.lanyard {
+  display: flex;
+  flex: 1;
+  min-width: 0;
   flex-direction: column;
   align-items: center;
   transform-origin: top center;
 }
 
-.hanger:nth-child(3n + 1) { rotate: -1deg; }
-.hanger:nth-child(3n + 2) { rotate: 1.2deg; }
+.hanger:nth-child(3n + 1) .lanyard { rotate: -1deg; }
+.hanger:nth-child(3n + 2) .lanyard { rotate: 1.2deg; }
 
-.hanger:hover {
+.hanger:hover .lanyard {
   animation: swing 1.4s ease-out;
 }
 
@@ -130,8 +206,9 @@
   .section { padding: 4.5rem 0 3rem; }
   .intro { padding: 0 1.25rem; }
   .rail { padding-inline: 1.25rem; }
+  .controls { padding: 0 1.25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hanger:hover { animation: none; }
+  .hanger:hover .lanyard { animation: none; }
 }

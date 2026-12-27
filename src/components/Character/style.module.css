@@ -29,6 +29,16 @@
   animation: wave 1.8s ease-in-out 3;
 }
 
+.dangle {
+  transform-origin: 521px 392px;
+  animation: dangle 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes dangle {
+  from { transform: rotate(-4deg); }
+  to { transform: rotate(4deg); }
+}
+
 @keyframes busy {
   0% { transform: none; }
   33% { transform: translateY(-7px) rotate(-0.7deg); }

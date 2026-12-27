@@ -37,7 +37,32 @@
 
 .nav a:hover { color: var(--ink); }
 
+.nav a[aria-current] {
+  color: var(--ink);
+  text-decoration: underline 3px var(--lamp);
+  text-underline-offset: 0.45rem;
+}
+
 .toggle { display: none; }
+
+.lang {
+  display: flex;
+  flex: none;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgb(23 32 27 / 0.1);
+}
+
+.lang button {
+  min-width: 2.4rem;
+  padding: 0.4rem 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: background 0.2s;
+}
+
+.lang button[aria-pressed="true"] { background: #fff; }
 
 .cta,
 .toggle {
@@ -83,15 +108,27 @@
   .open { display: flex; }
 }
 
+@media (max-width: 480px) {
+  .brand { font-size: 1.1rem; }
+  .cta,
+  .toggle {
+    padding: 0.6rem 0.65rem;
+    font-size: 0.875rem;
+  }
+  .lang button { min-width: 1.85rem; padding: 0.4rem 0.25rem; }
+}
+
 @media (max-width: 380px) {
   .inner {
     gap: 0.25rem;
     padding: 0 1rem;
   }
-  .brand { font-size: 1.15rem; }
+  .brand { font-size: 1rem; }
   .cta,
-  .toggle {
-    padding: 0.6rem 0.8rem;
-    font-size: 0.9rem;
-  }
+  .toggle { padding: 0.55rem 0.6rem; font-size: 0.85rem; }
+}
+
+/* Not enough room for everything on the very smallest phones; the page still ends with the contact section */
+@media (max-width: 345px) {
+  .cta { display: none; }
 }

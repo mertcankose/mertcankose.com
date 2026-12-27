@@ -1,6 +1,8 @@
-import { useEffect } from "react";
+import { Suspense, useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
-import { Footer, Header } from "../components";
+import Footer from "../components/Footer";
+import Header from "../components/Header";
+import Skeleton from "../components/Skeleton";
 import { PhotoProvider } from "react-photo-view";
 import "react-photo-view/dist/react-photo-view.css";
 import { analytics, logEvent } from "../firebase";
@@ -20,7 +22,6 @@ const Analytics = () => {
 
 const RootLayout = () => {
   const { pathname, hash } = useLocation();
-  const fullBleed = pathname === "/" || pathname === "/career";
 
   useEffect(() => {
     if (!hash) window.scrollTo({ top: 0, behavior: "instant" });
@@ -30,9 +31,11 @@ const RootLayout = () => {
     <>
       <Analytics />
       <Header />
-      <main className={fullBleed ? undefined : "max-w-[1240px] min-h-[70vh] mx-auto"}>
+      <main>
         <PhotoProvider>
-          <Outlet />
+          <Suspense fallback={<Skeleton />}>
+            <Outlet />
+          </Suspense>
         </PhotoProvider>
       </main>
       <Footer />

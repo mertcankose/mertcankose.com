@@ -42,8 +42,6 @@ import omAppPhoto1 from "../assets/images/omapp/photo1.webp";
 import omAppPhoto2 from "../assets/images/omapp/photo2.webp";
 import finrendPhoto1 from "../assets/images/finrend/photo1.webp";
 import finrendPhoto2 from "../assets/images/finrend/photo2.webp";
-import playlandPhoto1 from "../assets/images/playland/photo1.webp";
-import playlandPhoto2 from "../assets/images/playland/photo2.webp";
 import openvotePhoto1 from "../assets/images/openvote/photo1.webp";
 import openvotePhoto2 from "../assets/images/openvote/photo2.webp";
 import usecoPhoto1 from "../assets/images/useco/photo1.webp";
@@ -83,15 +81,9 @@ import sipsPhoto7 from "../assets/images/sips/photo7.webp";
 import develadPhoto1 from "../assets/images/develad/photo1.webp";
 import develadPhoto2 from "../assets/images/develad/photo2.webp";
 
-import storifyImage from "../assets/images/storify/storify.webp";
-import storifyPhoto1 from "../assets/images/storify/photo1.webp";
-import storifyPhoto2 from "../assets/images/storify/photo2.webp";
-import storifyPhoto3 from "../assets/images/storify/photo3.webp";
+import storifyImage from "../assets/images/soundify/icon.webp";
 
-import flowaiImage from "../assets/images/flowai/flowai.webp";
-import flowaiPhoto1 from "../assets/images/flowai/photo1.webp";
-import flowaiPhoto2 from "../assets/images/flowai/photo2.webp";
-import flowaiPhoto3 from "../assets/images/flowai/photo3.webp";
+import flowaiImage from "../assets/images/flow/icon.webp";
 
 import finrendstakeImage from "../assets/images/finrendstake/finrendstake.webp";
 import finrendstakePhoto1 from "../assets/images/finrendstake/photo1.webp";
@@ -129,19 +121,102 @@ import weatherPhoto3 from "../assets/images/weather/photo3.webp";
 import weatherPhoto4 from "../assets/images/weather/photo4.webp";
 import weatherPhoto5 from "../assets/images/weather/photo5.webp";
 
-import genoImage from "../assets/images/geno/geno.png";
-import hairyImage from "../assets/images/hairy/hairy.png";
+import woveImage from "../assets/images/wove/wove.webp";
+import domeImage from "../assets/images/dome/dome.webp";
+import hairyPhoto1 from "../assets/images/hairy/photo1.webp";
+import hairyPhoto2 from "../assets/images/hairy/photo2.webp";
+import hairyPhoto3 from "../assets/images/hairy/photo3.webp";
+import hairyPhoto4 from "../assets/images/hairy/photo4.webp";
+import genoPhoto1 from "../assets/images/geno/photo1.webp";
+import genoPhoto2 from "../assets/images/geno/photo2.webp";
+import genoPhoto3 from "../assets/images/geno/photo3.webp";
+import genoPhoto4 from "../assets/images/geno/photo4.webp";
+import genoPhoto5 from "../assets/images/geno/photo5.webp";
+import flowaiPhoto1 from "../assets/images/flow/screen1.webp";
+import flowaiPhoto2 from "../assets/images/flow/screen2.webp";
+import flowaiPhoto3 from "../assets/images/flow/screen3.webp";
+import flowaiPhoto4 from "../assets/images/flow/screen4.webp";
+import flowaiPhoto5 from "../assets/images/flow/screen5.webp";
+import wovePhoto1 from "../assets/images/wove/photo1.webp";
+import wovePhoto2 from "../assets/images/wove/photo2.webp";
+import wovePhoto3 from "../assets/images/wove/photo3.webp";
+import wovePhoto4 from "../assets/images/wove/photo4.webp";
+import wovePhoto5 from "../assets/images/wove/photo5.webp";
+import wovePhoto6 from "../assets/images/wove/photo6.webp";
+import storifyPhoto1 from "../assets/images/soundify/screen1.webp";
+import storifyPhoto2 from "../assets/images/soundify/screen2.webp";
+import storifyPhoto3 from "../assets/images/soundify/screen3.webp";
+import storifyPhoto4 from "../assets/images/soundify/screen4.webp";
+import storifyPhoto5 from "../assets/images/soundify/screen5.webp";
+import storifyPhoto6 from "../assets/images/soundify/screen6.webp";
+import domePhoto1 from "../assets/images/dome/photo1.webp";
+import domePhoto2 from "../assets/images/dome/photo2.webp";
+import domePhoto3 from "../assets/images/dome/photo3.webp";
+import domePhoto4 from "../assets/images/dome/photo4.webp";
+import domePhoto5 from "../assets/images/dome/photo5.webp";
+import domePhoto6 from "../assets/images/dome/photo6.webp";
+
+import playlandScreen1 from "../assets/images/playland/screen1.webp";
+import playlandScreen2 from "../assets/images/playland/screen2.webp";
+import playlandScreen3 from "../assets/images/playland/screen3.webp";
+import playlandScreen4 from "../assets/images/playland/screen4.webp";
+import playlandScreen5 from "../assets/images/playland/screen5.webp";
+import genoImage from "../assets/images/geno/icon.png";
+import hairyImage from "../assets/images/hairy/icon.png";
 
 
 export const selectedWorks = [
   {
+    image: woveImage,
+    title: "Wove",
+    description:
+      "Turns your photos into short AI videos. Pick a trending effect or describe the scene, add a photo and share the clip.",
+    tags: ["React Native", "Expo", "AI Video", "NodeJS", "Express", "MongoDB"],
+    playStore: "",
+    appStore: "https://apps.apple.com/us/app/ai-photo-to-video-maker-wove/id6754291568",
+    webLink: "https://wove.hiddenz.one/",
+    githubLink: "",
+    generalLink: "/work/wove",
+    type: "mobile",
+    type2: "backend",
+  },
+  {
+    image: domeImage,
+    title: "Dome",
+    description:
+      "Redesigns your home from a single photo. Rooms, gardens and facades get a new look while the walls and windows stay where they are.",
+    tags: ["React Native", "Expo", "AI", "NodeJS", "Express", "MongoDB"],
+    playStore: "",
+    appStore: "https://apps.apple.com/us/app/dome-ai-home-design/id6819105840",
+    webLink: "https://dome.hiddenz.one/",
+    githubLink: "",
+    generalLink: "/work/dome",
+    type: "mobile",
+    type2: "backend",
+  },
+  {
+    image: flowaiImage,
+    title: "Flow",
+    description:
+      "Turns an idea into a complete song. Describe the sound, write the lyrics or let AI do it, and listen to your track in moments.",
+    tags: ["React Native", "NodeJS", "Express", "MongoDB", "Music API"],
+    playStore: "https://play.google.com/store/apps/details?id=com.mertcankose.flowai",
+    appStore: "https://apps.apple.com/us/app/flow-ai-music-song-maker/id6740488650",
+    webLink: "https://flowai.hiddenz.one/",
+    githubLink: "",
+    generalLink: "/work/flowai",
+    type: "mobile",
+    type2: "backend",
+  },
+  {
     image: genoImage,
-    title: "Geno AI",
-    description: "AI-powered face swap — swap faces in photos with a single tap.",
+    title: "Geno",
+    description:
+      "An AI photo studio. Turn a selfie into a headshot, a couple photo, a cartoon or a birthday shot, and bring old photos back to life.",
     tags: ["React Native", "AI", "Machine Learning"],
-    playStore: "https://play.google.com/store/apps/details?id=com.mertcankose.geno",
-    appStore: "https://apps.apple.com/app/id6755238268",
-    webLink: "",
+    playStore: "",
+    appStore: "https://apps.apple.com/us/app/ai-couple-photo-creator-geno/id6755238268",
+    webLink: "https://geno.hiddenz.one/",
     githubLink: "",
     generalLink: "/work/geno",
     type: "mobile",
@@ -149,37 +224,26 @@ export const selectedWorks = [
   },
   {
     image: hairyImage,
-    title: "Hair Color",
-    description: "Try a new hair colour before you commit — powered by AI and augmented reality.",
-    tags: ["React Native", "AI", "AR", "Machine Learning"],
+    title: "Hairy",
+    description:
+      "Try on hairstyles and hair colours with AI before you commit. It also reads your face shape and suggests what suits you.",
+    tags: ["React Native", "AI", "Machine Learning"],
     playStore: "",
-    appStore: "https://apps.apple.com/tr/app/hairy-hairstyle-try-on/id6759252820",
-    webLink: "",
+    appStore: "https://apps.apple.com/us/app/hairy-hairstyle-try-on/id6759252820",
+    webLink: "https://hairstyle.hiddenz.one/",
     githubLink: "",
     generalLink: "/work/hairy",
     type: "mobile",
     type2: "",
   },
   {
-    image: flowaiImage,
-    title: "FlowAI",
-    description: "Transform your ideas into professionally crafted rap songs using AI technology.",
-    tags: ["React Native", "NodeJS", "Express", "MongoDB", "Music API"],
-    playStore: "",
-    appStore: "https://apps.apple.com/tr/app/ai-rap-music-generator-flow-ai/id6740488650",
-    webLink: "https://flowai-web.vercel.app/",
-    githubLink: "",
-    generalLink: "/work/flowai",
-    type: "mobile",
-    type2: "backend",
-  },
-  {
     image: storifyImage,
-    title: "Storify",
-    description: "Discover a world of calming bedtime stories and customizable sleep sounds.",
+    title: "Soundify",
+    description:
+      "Mix rain, ocean, white noise and ASMR into your own sleep sound, or fall asleep to a bedtime story.",
     tags: ["React Native", "Supabase", "ElevenLabs API", "Firebase"],
     playStore: "https://play.google.com/store/apps/details?id=com.kosemertcan.storify",
-    appStore: "https://apps.apple.com/us/app/storify/id6739540392",
+    appStore: "https://apps.apple.com/us/app/asmr-sleep-sound-mix-soundify/id6739540392",
     webLink: "https://storifyapp.vercel.app/",
     githubLink: "",
     generalLink: "/work/storify",
@@ -367,7 +431,7 @@ export const selectedWorks = [
     image: finrendMobileImage,
     title: "Finrend",
     description:
-      "Finrend is a financial application taht followed signals from the stock market and gave recommendations to users.",
+      "Finrend is a financial application that followed signals from the stock market and gave recommendations to users.",
     tags: ["React Native"],
     playStore: "https://play.google.com/store/apps/details?id=com.finrend",
     appStore: "https://apps.apple.com/gw/app/finrend-your-financial-friend/id1633138818",
@@ -608,18 +672,87 @@ export const selectedWorks = [
 
 export const allWorks = [
   {
+    name: "wove",
+    image: woveImage,
+    title: "Wove",
+    description:
+      "Turns your photos into short AI videos. Pick a trending effect or describe the scene, add a photo and share the clip.",
+    tags: ["React Native", "Expo", "AI Video", "NodeJS", "Express", "MongoDB"],
+    playStore: "",
+    appStore: "https://apps.apple.com/us/app/ai-photo-to-video-maker-wove/id6754291568",
+    webLink: "https://wove.hiddenz.one/",
+    githubLink: "",
+    generalLink: "/work/wove",
+    photo1: wovePhoto1,
+    photo2: wovePhoto2,
+    photo3: wovePhoto3,
+    photo4: wovePhoto4,
+    photo5: wovePhoto5,
+    photo6: wovePhoto6,
+    text: "",
+    type: "mobile",
+    type2: "backend",
+  },
+  {
+    name: "dome",
+    image: domeImage,
+    title: "Dome",
+    description:
+      "Redesigns your home from a single photo. Rooms, gardens and facades get a new look while the walls and windows stay where they are.",
+    tags: ["React Native", "Expo", "AI", "NodeJS", "Express", "MongoDB"],
+    playStore: "",
+    appStore: "https://apps.apple.com/us/app/dome-ai-home-design/id6819105840",
+    webLink: "https://dome.hiddenz.one/",
+    githubLink: "",
+    generalLink: "/work/dome",
+    photo1: domePhoto1,
+    photo2: domePhoto2,
+    photo3: domePhoto3,
+    photo4: domePhoto4,
+    photo5: domePhoto5,
+    photo6: domePhoto6,
+    text: "",
+    type: "mobile",
+    type2: "backend",
+  },
+  {
+    name: "flowai",
+    image: flowaiImage,
+    title: "Flow",
+    description:
+      "Turns an idea into a complete song. Describe the sound, write the lyrics or let AI do it, and listen to your track in moments.",
+    tags: ["React Native", "NodeJS", "Express", "MongoDB", "Music API"],
+    playStore: "https://play.google.com/store/apps/details?id=com.mertcankose.flowai",
+    appStore: "https://apps.apple.com/us/app/flow-ai-music-song-maker/id6740488650",
+    webLink: "https://flowai.hiddenz.one/",
+    githubLink: "",
+    generalLink: "/work/flowai",
+    photo1: flowaiPhoto1,
+    photo2: flowaiPhoto2,
+    photo3: flowaiPhoto3,
+    photo4: flowaiPhoto4,
+    photo5: flowaiPhoto5,
+    text: "",
+    type: "mobile",
+    type2: "backend",
+  },
+  {
     name: "geno",
     image: genoImage,
-    title: "Geno AI",
+    title: "Geno",
     description:
-      "AI-powered face swap application. Users upload two photos and the app seamlessly blends one face onto another — realistic, fast, and shareable.",
+      "An AI photo studio. Turn a selfie into a headshot, a couple photo, a cartoon or a birthday shot, and bring old photos back to life.",
     tags: ["React Native", "AI", "Machine Learning"],
-    playStore: "https://play.google.com/store/apps/details?id=com.mertcankose.geno",
-    appStore: "https://apps.apple.com/app/id6755238268",
-    webLink: "",
+    playStore: "",
+    appStore: "https://apps.apple.com/us/app/ai-couple-photo-creator-geno/id6755238268",
+    webLink: "https://geno.hiddenz.one/",
     githubLink: "",
     generalLink: "/work/geno",
-    photo1: genoImage,
+    photo1: genoPhoto1,
+    photo2: genoPhoto2,
+    photo3: genoPhoto3,
+    photo4: genoPhoto4,
+    photo5: genoPhoto5,
     text: "",
     type: "mobile",
     type2: "",
@@ -627,52 +760,41 @@ export const allWorks = [
   {
     name: "hairy",
     image: hairyImage,
-    title: "Hair Color",
+    title: "Hairy",
     description:
-      "AI-powered app that lets users preview different hair colours on their own photo or in real-time camera view. Pick a shade, see the result instantly.",
-    tags: ["React Native", "AI", "AR", "Machine Learning"],
+      "Try on hairstyles and hair colours with AI before you commit. It also reads your face shape and suggests what suits you.",
+    tags: ["React Native", "AI", "Machine Learning"],
     playStore: "",
-    appStore: "https://apps.apple.com/tr/app/hairy-hairstyle-try-on/id6759252820",
-    webLink: "",
+    appStore: "https://apps.apple.com/us/app/hairy-hairstyle-try-on/id6759252820",
+    webLink: "https://hairstyle.hiddenz.one/",
     githubLink: "",
     generalLink: "/work/hairy",
-    photo1: hairyImage,
+    photo1: hairyPhoto1,
+    photo2: hairyPhoto2,
+    photo3: hairyPhoto3,
+    photo4: hairyPhoto4,
     text: "",
     type: "mobile",
     type2: "",
   },
   {
-    name: "flowai",
-    image: flowaiImage,
-    title: "FlowAI",
-    description: "Transform your ideas into professionally crafted rap songs using AI technology.",
-    tags: ["React Native", "NodeJS", "Express", "MongoDB", "Music API"],
-    playStore: "",
-    appStore: "https://apps.apple.com/tr/app/ai-rap-music-generator-flow-ai/id6740488650",
-    webLink: "https://flowai-web.vercel.app/",
-    githubLink: "",
-    generalLink: "/work/flowai",
-    photo1: flowaiPhoto1,
-    photo2: flowaiPhoto2,
-    photo3: flowaiPhoto3,
-    text: "",
-    type: "mobile",
-    type2: "backend",
-  },
-  {
     name: "storify",
     image: storifyImage,
-    title: "Storify",
-    description: "Discover a world of calming bedtime stories and customizable sleep sounds.",
-    tags: ["React Native", "Supabase", "ElevenLabs API", "Firebae"],
+    title: "Soundify",
+    description:
+      "Mix rain, ocean, white noise and ASMR into your own sleep sound, or fall asleep to a bedtime story.",
+    tags: ["React Native", "Supabase", "ElevenLabs API", "Firebase"],
     playStore: "https://play.google.com/store/apps/details?id=com.kosemertcan.storify",
-    appStore: "https://apps.apple.com/us/app/storify/id6739540392",
+    appStore: "https://apps.apple.com/us/app/asmr-sleep-sound-mix-soundify/id6739540392",
     webLink: "https://storifyapp.vercel.app/",
     githubLink: "",
     generalLink: "/work/storify",
     photo1: storifyPhoto1,
     photo2: storifyPhoto2,
     photo3: storifyPhoto3,
+    photo4: storifyPhoto4,
+    photo5: storifyPhoto5,
+    photo6: storifyPhoto6,
     text: "",
     type: "mobile",
     type2: "",
@@ -909,7 +1031,7 @@ export const allWorks = [
     image: finrendMobileImage,
     title: "Finrend",
     description:
-      "Finrend is a financial application taht followed signals from the stock market and gave recommendations to users.",
+      "Finrend is a financial application that followed signals from the stock market and gave recommendations to users.",
     tags: ["React Native"],
     playStore: "https://play.google.com/store/apps/details?id=com.finrend",
     appStore: "https://apps.apple.com/gw/app/finrend-your-financial-friend/id1633138818",
@@ -961,7 +1083,7 @@ export const allWorks = [
     name: "tummiad",
     image: tummiadImage,
     title: "Tümmiad",
-    description: "Tüm Mucitler İcat-İnovasyon ve Araştırma Derneğimi Resmi Web Sitesi",
+    description: "The official website of an association for inventors, invention and research.",
     tags: ["Wordpress"],
     playStore: "",
     appStore: "",
@@ -978,7 +1100,7 @@ export const allWorks = [
     name: "1f1t",
     image: birF1TImage,
     title: "1 Fikir 1 Türkiye",
-    description: "1 Fikir 1 Türkiye Organizasyonunun Resmi Websitesi",
+    description: "The official website of the 1 Fikir 1 Türkiye organisation.",
     tags: ["Wordpress"],
     playStore: "",
     appStore: "",
@@ -1021,8 +1143,11 @@ export const allWorks = [
     webLink: "plndverse.com",
     githubLink: "",
     generalLink: "/work/playland",
-    photo1: playlandPhoto1,
-    photo2: playlandPhoto2,
+    photo1: playlandScreen1,
+    photo2: playlandScreen2,
+    photo3: playlandScreen3,
+    photo4: playlandScreen4,
+    photo5: playlandScreen5,
     text: "",
     type: "mobile",
     type2: "",

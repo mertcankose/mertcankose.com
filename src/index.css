@@ -27,6 +27,15 @@ html {
   scroll-behavior: smooth;
 }
 
+/* On short pages the footer grows, so nothing shows below it */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+#root > footer { flex: 1; }
+
 /* clip, not hidden: hidden would break the sticky header */
 body {
   overflow-x: clip;
